@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN",
+    Quicksand, "Helvetica Neue", Arial, sans-serif;
+  background: #f4f0ff;
+  color: #111827;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.page {
+  flex: 1;
+  padding: 32px 24px 40px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 2.1rem;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px 20px;
+  box-shadow: 0 10px 26px rgba(148, 163, 184, 0.2);
+  border: 1px solid rgba(229, 231, 235, 0.9);
+}
+
+.card.pink { background: #ffe4f3; }
+.card.blue { background: #e0f2fe; }
+.card.green { background: #dcfce7; }
+
+button {
+  border-radius: 999px;
+  border: none;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #bfdbfe;
+  color: #111827;
+  box-shadow: none;
+}
+
+button.secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+  background: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #bfdbfe;
+  box-shadow: none;
+}
